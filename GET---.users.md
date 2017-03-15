@@ -30,4 +30,33 @@ A list of `user` objects with the following keys and values:
 - **`404` Not Found** - Misspelled route.
 
 ## Return (shortened for example purpose)
-
+```JSON
+{
+  "users": [
+      {
+        "_id": "58c5f854bf97a2fa479f5daf",
+        "username": "test.user.2",
+        "first_name": "test.2",
+        "last_name": "user.2",
+        "password": "password123.2",
+        "email": "test.user.2@gmail.com",
+        "__v": 0,
+        "security": {
+          "verification_code": null,
+          "backup_email": null,
+          "two_factor_auth": false
+        },
+        "notification_preferences": {
+          "backup_email_reminder": true,
+          "password_reminder": true,
+          "updates": true,
+          "newsletter": true
+        },
+        "notification_list": [],
+        "social_media": [],
+        "last_user_interaction": "2017-03-13T01:39:32.319Z",
+        "signup_date": "2017-03-13T01:39:32.319Z",
+        "email_is_verified": false
+      }, ...
+}
+```
