@@ -30,7 +30,7 @@ A list of `user` objects with the following keys and values:
 - **`404` Not Found** - Misspelled route.
 
 ## Return (shortened for example purpose)
-```JSON
+``` json
 {
   "users": [
       {
