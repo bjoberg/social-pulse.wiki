@@ -1,4 +1,7 @@
+The Social Pulse API provides access to Social Pulse content. Version 1 of the API is limited to retrieving user content. The API is a REST API. Currently, return format for all endpoints is JSON.
+
 # Basics
+**Base_Url**: http://localhost:8000/api/v1
 # Endpoints
 ## GET
 ### User Resources
