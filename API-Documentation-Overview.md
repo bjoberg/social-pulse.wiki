@@ -3,30 +3,38 @@
 ## GET
 ### User Resources
 * [<code>GET</code> /users]()
-* [<code>GET</code> /user/:userid]()
-* [<code>GET</code> /user/:userid/username]()
-* [<code>GET</code> /user/:userid/first_name]()
-* [<code>GET</code> /user/:userid/last_name]()
-* [<code>GET</code> /user/:userid/password]()
-* [<code>GET</code> /user/:userid/email]()
-* [<code>GET</code> /user/:userid/email_is_verified]()
-* [<code>GET</code> /user/:userid/signup_date]()
-* [<code>GET</code> /user/:userid/last_user_interaction]()
-* [<code>GET</code> /user/:userid/social]()
-* [<code>GET</code> /user/:userid/notificaiton_list]()
-* [<code>GET</code> /user/:userid/notification_preferences]()
-* [<code>GET</code> /user/:userid/security]()
+* [<code>GET</code> /user/:userId]()
+* [<code>GET</code> /user/:userId/username]()
+* [<code>GET</code> /user/:userId/first_name]()
+* [<code>GET</code> /user/:userId/last_name]()
+* [<code>GET</code> /user/:userId/password]()
+* [<code>GET</code> /user/:userId/email]()
+* [<code>GET</code> /user/:userId/email_is_verified]()
+* [<code>GET</code> /user/:userId/signup_date]()
+* [<code>GET</code> /user/:userId/last_user_interaction]()
+* [<code>GET</code> /user/:userId/social]()
+* [<code>GET</code> /user/:userId/notification_list]()
+* [<code>GET</code> /user/:userId/notification_preferences]()
+* [<code>GET</code> /user/:userId/security]()
+### Notification Resources
 ## PUT
-* [<code>PUT</code> /user/:userid/username]()
-* [<code>PUT</code> /user/:userid/first_name]()
-* [<code>PUT</code> /user/:userid/last_name]()
-* [<code>PUT</code> /user/:userid/password]()
-* [<code>PUT</code> /user/:userid/email]()
-* [<code>PUT</code> /user/:userid/email_is_verified]()
-* [<code>PUT</code> /user/:userid/last_user_interaction]()
-* <code>PUT</code> /user/:userid/social 
-* <code>PUT</code> /user/:userid/notification_preferences
-* <code>PUT</code> /user/:userid/security  
-
+### User Resources
+* [<code>PUT</code> /user/:userId/username]()
+* [<code>PUT</code> /user/:userId/first_name]()
+* [<code>PUT</code> /user/:userId/last_name]()
+* [<code>PUT</code> /user/:userId/password]()
+* [<code>PUT</code> /user/:userId/email]()
+* [<code>PUT</code> /user/:userId/email_is_verified]()
+* [<code>PUT</code> /user/:userId/last_user_interaction]()
+* <code>PUT</code> /user/:userId/social 
+* <code>PUT</code> /user/:userId/notification_preferences
+* <code>PUT</code> /user/:userId/security  
+### Notification Resources
 ## POST
+### User Resources
+* [<code>POST</code> /user]()  
+### Notification Resources
 ## DELETE
+### User Resources
+* [<code>DELETE</code> /user/:userId]()  
+### Notification Resources
