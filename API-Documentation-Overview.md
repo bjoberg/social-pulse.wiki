@@ -18,6 +18,14 @@
 ## PUT
 * [<code>PUT</code> /users/:userid/username]()
 * [<code>PUT</code> /users/:userid/first_name]()
+* [<code>PUT</code> /users/:userid/last_name]()
+* [<code>PUT</code> /users/:userid/password]()
+* [<code>PUT</code> /users/:userid/email]()
+* [<code>PUT</code> /users/:userid/email_is_verified]()
+* [<code>PUT</code> /users/:userid/last_user_interaction]()
+* <code>PUT</code> /users/:userid/social 
+* <code>PUT</code> /users/:userid/notification_preferences
+* <code>PUT</code> /users/:userid/security  
 
 ## POST
 ## DELETE
