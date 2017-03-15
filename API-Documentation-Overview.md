@@ -1,6 +1,7 @@
 # Basics
 # Endpoints
 ## GET
+### User Resources
 * [<code>GET</code> /users]()
 * [<code>GET</code> /user/:userid]()
 * [<code>GET</code> /user/:userid/username]()
