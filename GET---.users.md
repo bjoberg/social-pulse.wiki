@@ -26,7 +26,7 @@ A list of `user` objects with the following keys and values:
 - **`email_is_verified`** - Boolean value stating if the email is verified or not
 
 ## Errors
-- **`500` Internal Server Error** — Something is broken within the server.
+- **`500` Internal Server Error** - Something is broken within the server.
 - **`404` Not Found** - Misspelled route.
 
 ## Return (shortened for example purpose)
@@ -57,6 +57,7 @@ A list of `user` objects with the following keys and values:
         "last_user_interaction": "2017-03-13T01:39:32.319Z",
         "signup_date": "2017-03-13T01:39:32.319Z",
         "email_is_verified": false
-      }, ...
+      }, 
+      ...
 }
 ```
