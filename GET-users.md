@@ -3,7 +3,7 @@
     GET /users
 
 ## Description
-This endpoint will return all of the users in the `user` database
+This endpoint will return all of the users.
 
 ## Authorization
 None
@@ -11,7 +11,7 @@ None
 ## Return Format
 A list of `user` objects with the following keys and values:
 
-- **`_id`** - Users unique object id
+- **`_id`** - User's unique object id
 - **`username`** - String representation of the username
 - **`first_name`** - String representation of the First name
 - **`last_name`** - String representation of the Last name
@@ -23,7 +23,7 @@ A list of `user` objects with the following keys and values:
 - **`social_media`** - List of social media objects
 - **`last_user_interaction`** - Date/time of the last time the user has used Social Pulse
 - **`signup_date`** - Date/time when the user created a Social Pulse account
-- **`email_is_verified`** - Boolean value stating if the email is verified or not
+- **`email_is_verified`** - Boolean value stating if the user's email is verified or not
 
 ## Errors
 - **`500` Internal Server Error** - Something is broken within the server.
