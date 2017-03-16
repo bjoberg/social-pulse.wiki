@@ -13,10 +13,10 @@ A single `user` object with the following keys and values:
 
 - **`_id`** - User's unique object id
 - **`username`** - String representation of the username
-- **`first_name`** - String representation of the First name
-- **`last_name`** - String representation of the Last name
-- **`password`** - String representation of the Password
-- **`email`** - String representation of the Email
+- **`first_name`** - String representation of the first name
+- **`last_name`** - String representation of the last name
+- **`password`** - String representation of the password
+- **`email`** - String representation of the email
 - **`security`** - Security preferences object for the specific user.
 - **`notification_preferences`** - Notification preferences object for the specific user
 - **`notification_list`** - List of notification object id's
