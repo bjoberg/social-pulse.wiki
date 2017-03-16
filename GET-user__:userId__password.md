@@ -12,7 +12,7 @@ None
 The `password` of a single `user` object with the following keys and values:
 
 - **`_id`** - User's unique object id
-- **`password`** - String representation of the First name
+- **`password`** - String representation of the password
 
 ## Errors
 - **`500` Internal Server Error** - Something is broken within the server.
