@@ -18,7 +18,7 @@ The `email_is_verified` field of a single `user` object with the following keys 
 - **`500` Internal Server Error** - Something is broken within the server.
 - **`404` Not Found** - Misspelled route.
 
-## Return (shortened for example purpose)
+## Return
 
 `GET {Base_URL}/user/58c5f854bf97a2fa479f5daf/email_is_verified` will return:
 
@@ -26,7 +26,7 @@ The `email_is_verified` field of a single `user` object with the following keys 
 {
   "user": {
     "_id": "58c5f854bf97a2fa479f5daf",
-    "email_is_verified": false,
+    "email_is_verified": false
   }
 }
 ```
