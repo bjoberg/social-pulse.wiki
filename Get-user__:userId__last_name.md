@@ -9,7 +9,7 @@ This endpoint will return the last name of a user with an `_id` value equal to t
 None
 
 ## Return Format
-The 'last_name` of a single `user` object with the following keys and values:
+The `last_name` of a single `user` object with the following keys and values:
 
 - **`_id`** - User's unique object id
 - **`last_name`** - String representation of the Last name
