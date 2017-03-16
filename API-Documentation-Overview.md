@@ -17,7 +17,7 @@ The Social Pulse API provides access to Social Pulse content. Version 1 of the A
 * [`GET` /user/:userId/last_user_interaction](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__last_user_interaction)
 * [`GET` /user/:userId/social](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__social)
 * [`GET` /user/:userId/notification_list](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__notification_list)
-* [`GET` /user/:userId/notification_preferences]()
+* [`GET` /user/:userId/notification_preferences](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__notification_preferences)
 * [`GET` /user/:userId/security]()
 ### Notification Resources
 ## PUT
