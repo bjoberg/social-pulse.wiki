@@ -30,6 +30,8 @@ A list of `user` objects with the following keys and values:
 - **`404` Not Found** - Misspelled route.
 
 ## Return (shortened for example purpose)
+
+`GET {Base_URL}/users` will return:
 ``` json
 {
   "users": [
