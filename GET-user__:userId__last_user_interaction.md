@@ -5,7 +5,7 @@
 ## Description
 This endpoint will return the last time a user interacted with Social Pulse who has an `_id` value equal to the `userId` parameter in the request.
 
-## Authorization
+## Authentication
 None
 
 ## Return Format
