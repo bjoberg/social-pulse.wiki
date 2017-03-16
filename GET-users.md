@@ -5,7 +5,7 @@
 ## Description
 This endpoint will return all of the users.
 
-## Authorization
+## Authentication
 None
 
 ## Return Format
