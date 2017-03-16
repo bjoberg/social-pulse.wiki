@@ -6,7 +6,7 @@ The Social Pulse API provides access to Social Pulse content. Version 1 of the A
 ## GET
 ### User Resources
 * [<code>GET</code> /users](https://github.com/bjoberg/social-pulse/wiki/GET---.users)
-* [<code>GET</code> /user/:userId]()
+* [<code>GET</code> /user/:userId](https://github.com/bjoberg/social-pulse/wiki/GET-.user.:userId)
 * [<code>GET</code> /user/:userId/username]()
 * [<code>GET</code> /user/:userId/first_name]()
 * [<code>GET</code> /user/:userId/last_name]()
