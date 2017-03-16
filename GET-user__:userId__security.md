@@ -5,7 +5,7 @@
 ## Description
 This endpoint will return the security preferences of a user with an `_id` value equal to the `userId` parameter in the request.
 
-## Authorization
+## Authentication
 None
 
 ## Return Format
