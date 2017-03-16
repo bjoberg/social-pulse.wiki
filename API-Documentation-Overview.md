@@ -22,7 +22,7 @@ The Social Pulse API provides access to Social Pulse content. Version 1 of the A
 ### Notification Resources
 ## PUT
 ### User Resources
-* [`PUT` /user/:userId/username]()
+* [`PUT` /user/:userId/username](https://github.com/bjoberg/social-pulse/wiki/PUT-user_:userId_username)
 * [`PUT` /user/:userId/first_name]()
 * [`PUT` /user/:userId/last_name]()
 * [`PUT` /user/:userId/password]()
