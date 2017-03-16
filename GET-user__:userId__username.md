@@ -18,7 +18,7 @@ The `username` of a single `user` object with the following keys and values:
 - **`500` Internal Server Error** - Something is broken within the server.
 - **`404` Not Found** - Misspelled route.
 
-## Return (shortened for example purpose)
+## Return
 
 `GET {Base_URL}/user/58c5f854bf97a2fa479f5daf/username` will return:
 
