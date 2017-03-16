@@ -9,7 +9,7 @@ This endpoint will return the first name of a user with an `_id` value equal to 
 None
 
 ## Return Format
-The 'first_name` of a single `user` object with the following keys and values:
+The `first_name` of a single `user` object with the following keys and values:
 
 - **`_id`** - User's unique object id
 - **`first_name`** - String representation of the First name
