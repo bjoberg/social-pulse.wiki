@@ -12,7 +12,7 @@ None
 The `first_name` of a single `user` object with the following keys and values:
 
 - **`_id`** - User's unique object id
-- **`first_name`** - String representation of the First name
+- **`first_name`** - String representation of the first name
 
 ## Errors
 - **`500` Internal Server Error** - Something is broken within the server.
