@@ -4,10 +4,9 @@ The Social Pulse API provides access to Social Pulse content. Version 1 of the A
 **Base_Url**: http://localhost:8000/api/v1
 # Endpoints
 ## GET
-### User Resources
 * [`GET` /users](https://github.com/bjoberg/social-pulse/wiki/GET-users)
-* [`GET` /user/:userId](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId)
-* [`GET` /user/:userId/username](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__username)
+* [`GET` /user/:userId](https://github.com/bjoberg/social-pulse/wiki/GET-user)
+* [`GET` /user/:userId/username](https://github.com/bjoberg/social-pulse/wiki/GET-user username)
 * [`GET` /user/:userId/first_name](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__first_name)
 * [`GET` /user/:userId/last_name](https://github.com/bjoberg/social-pulse/wiki/Get-user__:userId__last_name)
 * [`GET` /user/:userId/password](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__password)
@@ -19,9 +18,7 @@ The Social Pulse API provides access to Social Pulse content. Version 1 of the A
 * [`GET` /user/:userId/notification_list](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__notification_list)
 * [`GET` /user/:userId/notification_preferences](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__notification_preferences)
 * [`GET` /user/:userId/security](https://github.com/bjoberg/social-pulse/wiki/GET-user__:userId__security)
-### Notification Resources
 ## PUT
-### User Resources
 * [`PUT` /user/:userId/username](https://github.com/bjoberg/social-pulse/wiki/PUT-user_:userId_username)
 * [`PUT` /user/:userId/first_name]()
 * [`PUT` /user/:userId/last_name]()
@@ -32,12 +29,7 @@ The Social Pulse API provides access to Social Pulse content. Version 1 of the A
 * `PUT` /user/:userId/social 
 * `PUT` /user/:userId/notification_preferences
 * `PUT` /user/:userId/security  
-### Notification Resources
 ## POST
-### User Resources
 * [`POST` /user]()  
-### Notification Resources
 ## DELETE
-### User Resources
 * [`DELETE` /user/:userId]()  
-### Notification Resources
