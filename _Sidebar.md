@@ -3,7 +3,7 @@ Production
 
 Development
   * [API Documentation](https://github.com/bjoberg/social-pulse/wiki/API-Documentation-Overview)
-  * Requirements and Specifications
+  * Requirements
     * [Competitive Landscape](https://github.com/bjoberg/social-pulse/wiki/Competitive-Landscape)
     * [User Requirements](https://github.com/bjoberg/social-pulse/wiki/User-Requirements)
-    * [User Interface Requirements]()
+    * [User Interface]()
