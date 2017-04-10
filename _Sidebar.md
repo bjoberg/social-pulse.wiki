@@ -1,7 +1,7 @@
 Production
   * [Deployment](https://github.com/bjoberg/social-pulse/wiki/Heroku-Deployment)
 
-Development
+# Development
   * [API Documentation](https://github.com/bjoberg/social-pulse/wiki/API-Documentation-Overview)
   * Requirements
     * [Competitive Landscape](https://github.com/bjoberg/social-pulse/wiki/Competitive-Landscape)
