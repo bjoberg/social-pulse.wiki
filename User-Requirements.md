@@ -47,5 +47,35 @@
 * Displays pictures of pulse team with descriptions and roles
 * Footer: same as home
 
+### Docs Home
+* Header: same as home
+* Displays a brief overview of what the “docs” are
+* Login button: directs user to login doc page where it provides details of how to login
+* “Account” category that has profile, notifications, and security buttons
+* Profile button: directs user to profile doc page that provides details on Pulse profiles
+* Notifications button: directs user to notifications doc page that provides details on Pulse profile notifications
+* Security button: directs user to security doc page that provides details on Pulse account security
+* “Social” category that list of buttons with each supported social media platform (Facebook, 500px, Flickr)
+  * Each button directs the user to the specific doc page of the platform they clicked on 
+  * These pages provide details of that specific social media account
+* Footer: same as home
+
+### Dashboard (user = logged in)
+* Header contains:
+  * Account button: directs user to account page
+  * Docs button: directs user to docs homepage
+  * Home button: directs user to Dashboard home
+  * Logout button: logs the user out and returns to home page
+* Displays stepper to guide user through making a new post or adding an album/photo
+  * Select post type
+    * Options include Generic Post or Image/Album
+  * What social media
+    * Dependent on the type of post specified by user, gives user ability to decide which social accounts to post to
+  * Configure post
+    * Create post dependent on type
+
+
+
+
 
 
