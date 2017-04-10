@@ -14,3 +14,4 @@
 
 ### Design & Planning
 * [User Interface](https://github.com/bjoberg/social-pulse/wiki/User-Interface)
+* [System Architecture](https://github.com/bjoberg/social-pulse/wiki/System-Architecture)
