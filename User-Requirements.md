@@ -73,6 +73,38 @@
     * Dependent on the type of post specified by user, gives user ability to decide which social accounts to post to
   * Configure post
     * Create post dependent on type
+* Footer: same as home
+
+### Account Page
+* Header: same as dashboard  
+* Lists the Pulse account info: name, email, linked social media accounts
+* Edit button: allows user to edit account info
+* Profile button: direct user to account page
+* Security button: direct user to dashboard/security page
+* Notifications button: direct user to notifications page
+* Lists all linked social media accounts
+* Footer: same as dashboard
+
+### Notifications Page
+* Header: same as dashboard
+* Notification preferences section: allows user to select notification preferences
+* Also has profile, security and notifications buttons
+* Footer: same as dashboard
+
+### Security Page
+* Header: same as dashboard
+* General security details section
+* Also has profile, security and notifications buttons
+* Footer: Same as dashboard
+
+## Stretch Goals
+* Tracking users post history on our site for a dashboard/history page and for security features to track recent activity 
+* Two factor authentication option in security/privacy sections of dashboard
+* Analytics describing social media usage for a user’s linked accounts.
+
+
+
+
 
 
 
