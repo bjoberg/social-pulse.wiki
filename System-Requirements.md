@@ -14,7 +14,24 @@ Therefore, our  plan entails:
 At the root level our application will depend on the API’s provided by social media companies. For our preliminary goal, these API’s include: Facebook, 500px, and Flickr. As our application grows so will our API usage, which will directly correlate with the social platforms we integrate. 
 
 ## Version Control
-Github -- Although it might sound weird to put this as a dependency, however, if Github suddenly deleted all our code, we would have a hard time figuring out how to merge all our working copies and branches into one version.
+Github - Although it might sound weird to put this as a dependency, however, if Github suddenly deleted all our code, we would have a hard time figuring out how to merge all our working copies and branches into one version.
 
 ## Continuous Integration
-[Travis-CI](https://travis-ci.org/bjoberg/social-pulse) -- We will use Travis-CI to automate our tests in multiple different environments to make sure the application is ready for production.
+[Travis-CI](https://travis-ci.org/bjoberg/social-pulse) - We will use Travis-CI to automate our tests in multiple different environments to make sure the application is ready for production.
+
+## Hosting
+Heroku - We will use Heroku as our hosting service, because they provide a great cloud platform as a service (PaaS) that will help us build our application and scale as needed. 
+
+## Application Statistics
+Google Analytics - Google analytics will help our team understand user behavior and make decisions based on this behavior. 
+
+## Front-end
+React.js -- We will use the React.js JavaScript libraries to implement our user interface for Pulse. We formally debated to use Angular but ultimately decided that React.js is much more useful. We would be able to quickly identify our components being rendered and will be easier to test in the long run. Our performance with React.js would be better given the Virtual DOM that React provides, allowing us to render pages quicker.
+
+Our front-end code will depend on bleeding edge technology to create modular code that is reusable and highly testable. Along with this, we know that both React.js and Angular 2 are well supported frameworks that will be around for the foreseeable future. We decided to use React.js for our user interface implementation.
+
+## Back-end
+JavaScript (Express) - To implement our back end, we opted to implement a server-side JavaScript framework known as Express for Node.js. This will allow us to build the entire website in JavaScript as Express will keep track of all the routes, views, controllers and requests for our Pulse website.
+
+## Data Storage
+MongoDB - We will be working with MongoDB for its document-based structure. Also, similar to Angular 2 and React.js, MongoDB is widely used and will be supported for the foreseeable future.
