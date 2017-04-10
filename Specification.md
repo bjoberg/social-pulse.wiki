@@ -1,0 +1,5 @@
+Pulse will consist of three separate subdomains: 1) www.pusle.io, 2) docs.pulse.io, 3) and dashboard.pulse.io. The www.pulse.io subdomain will be public, and will hold all of our general information. Users will not have to sign in / create an account to view these pages. The main objective of this subdomain is provide users with as much information as possible, intriguing them to sign up for our services.
+
+The docs.pulse.io domain will also be public and will not require someone to sign in / create an account. However, the target audience for the pages within this subdomain are those users who are already Pulse customers. These pages will help customers with any questions or issues they may have about our services.
+
+Finally, the dashboard.pulse.io subdomain will be restricted to pulse customers only. Users will have to sign in / create an account to view these pages. This subdomain will hold our main application and suite of services.
