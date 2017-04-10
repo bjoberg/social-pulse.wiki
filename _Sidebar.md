@@ -1,3 +1,4 @@
+* [Home](https://github.com/bjoberg/social-pulse/wiki)
 # Production
   * [Deployment](https://github.com/bjoberg/social-pulse/wiki/Heroku-Deployment)
 
