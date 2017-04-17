@@ -7,7 +7,7 @@
 
 **Not recommended**: If you would like to test our code locally, please follow the steps below. Again, this is **not recommended** because you will have to download all dependencies and posting to Facebook will not work because the app is in development mode.
 
-# Loccal Setup [not recommended]
+# Local Setup [not recommended]
 ## Prerequisites
 Please make sure the following items are installed on your local machine.
 * [MongoDb](https://docs.mongodb.com/manual/installation/#tutorials)
