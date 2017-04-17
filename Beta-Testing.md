@@ -3,7 +3,7 @@
 * **Code**: [testing iteration](#).
 * **Bug Reporting**: [bug tracker](https://github.com/bjoberg/social-pulse/issues).
 
-**Recommended**: It is recommended that you test our product using [this link](http://social-pulse.herokuapp.com/). Using this link will allow you full functionality without having to downloading anything locally.
+**Recommended**: It is recommended that you test our product using [this link](http://social-pulse.herokuapp.com/). Using this link will allow you full functionality without having to download anything locally.
 
 **Not recommended**: If you would like to test our code locally, please follow the steps below. Again, this is **not recommended** because you will have to download all dependencies and posting to Facebook will not work because the app is in development mode.
 
