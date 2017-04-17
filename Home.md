@@ -14,6 +14,6 @@ Pulse is a web application that will take a user’s social media account data a
 | [Lucas Stefanski](https://github.com/stefaluc) | [Ivan Pereda-Zorrilla](https://github.com/ivanpereda95) | [Kenny Gao](https://github.com/kgao9) | [Casey Jordan](https://github.com/cjordan100) |
 
 ### Back-end
-|[![Brett Oberg](https://avatars0.githubusercontent.com/u/8784586?v=3&s=130)](https://github.com/bjoberg)|[![Oscar Juarez](https://avatars1.githubusercontent.com/u/17089781?v=3&s=130)](https://github.com/oj726)||
+|[![Brett Oberg](https://avatars0.githubusercontent.com/u/8784586?v=3&s=130)](https://github.com/bjoberg)|[![Oscar Juarez](https://avatars1.githubusercontent.com/u/17089781?v=3&s=130)](https://github.com/oj726)|[![Eli Wrenn](https://avatars3.githubusercontent.com/u/25535984?v=3&s=130)](https://github.com/ewrenn24)|
 |---|---|---|
 | [Brett Oberg](https://github.com/bjoberg) | [Oscar Juarez](https://github.com/oj726) | [Eli Wrenn](https://github.com/ewrenn24) |
