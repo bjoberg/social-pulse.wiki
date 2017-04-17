@@ -1,5 +1,5 @@
 # Social Pulse
-* **Link**: [https://dashboard.heroku.com/apps/social-pulse](https://dashboard.heroku.com/apps/social-pulse)
+* **Link**: [https://social-pulse.herokuapp.com/](https://social-pulse.herokuapp.com/)
 * **Purpose**: CS 506 Software Engineering, Spring 2017
 
 ## Abstract
