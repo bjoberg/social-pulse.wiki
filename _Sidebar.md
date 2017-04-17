@@ -2,10 +2,10 @@
 
 # Production
 * [Deployment](https://github.com/bjoberg/social-pulse/wiki/Heroku-Deployment)
-
-# Development
 * [Beta Testing](https://github.com/bjoberg/social-pulse/wiki/Beta-Testing)
 * [API Documentation](https://github.com/bjoberg/social-pulse/wiki/API-Documentation-Overview)
+
+# Development
 * [Social Media Information](https://github.com/bjoberg/social-pulse/wiki/Social-Media-Information)
 
  ### Requirements
