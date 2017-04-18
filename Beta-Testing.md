@@ -24,7 +24,7 @@ Please make sure the following items are installed on your local machine.
 * [NPM](https://nodejs.org/en/download/)
 
 ## Installation
-1. Download the [beta testing](#) release to your local computer
+1. Download the [beta testing](https://github.com/bjoberg/social-pulse/releases/tag/v0.3.0) release to your local computer
 2. Within the terminal, navigate to your downloaded version and install all external packages by running the command: `npm install`
 3. In a new terminal tab start your local mongo daemon by running: `mongod`
 4. Finally, in another new terminal tab, run the following (in /social-pulse directory) to start the local server: `npm start`
