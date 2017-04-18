@@ -1,4 +1,4 @@
-# Overview
+# Testing Overview
 * **Product**: [http://social-pulse.herokuapp.com/](http://social-pulse.herokuapp.com/)
 * **Code**: [beta testing](#)
 * **Bug Reporting**: [bug tracker](https://github.com/bjoberg/social-pulse/issues)
