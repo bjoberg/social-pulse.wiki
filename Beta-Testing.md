@@ -15,6 +15,9 @@ Please make sure the following items are installed on your local machine.
 * [NPM](https://nodejs.org/en/download/)
 
 ## Installation
-
+1. Clone or fork this repository by running the following on the command: `git clone https://github.com/bjoberg/social-pulse`
+2. Within the terminal, navigate to your local repository (/social-pulse) and install all external packages by running the command: `npm install`
+3. In a new terminal tab start your local mongo daemon by running: `mongod`
+4. Finally, in another new terminal tab, run the following (in /social-pulse directory) to start the local server: `npm start`
 
 ## Post Installation
