@@ -1,6 +1,6 @@
 # Overview
 * **Product**: [http://social-pulse.herokuapp.com/](http://social-pulse.herokuapp.com/)
-* **Code**: [testing iteration](#)
+* **Code**: [beta testing](#)
 * **Bug Reporting**: [bug tracker](https://github.com/bjoberg/social-pulse/issues)
 
 **Recommended**: It is recommended that you test our product using [this link](http://social-pulse.herokuapp.com/). Using this link will allow you full functionality without having to download anything locally.
