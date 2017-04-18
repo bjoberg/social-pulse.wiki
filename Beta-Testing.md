@@ -5,12 +5,12 @@
 
 **Recommended**: It is recommended that you test our product using [this link](http://social-pulse.herokuapp.com/). Using this link will allow you full functionality without having to download anything locally.
 
-**Not recommended**: If you would like to test our code locally, please follow the steps below. Again, this is **not recommended** because you will have to download all dependencies and posting to Facebook will not work because the app is in development mode.
+**Not recommended**: If you would like to test our project locally, please follow the steps below. Again, this is **not recommended** because you will have to download all dependencies and posting to Facebook will not work because the app is in development mode.
 
 # Facebook Testing Account
 Facebook has not approved our application for public use yet so for now you need to sign into our test user Facebook account.
 
-**Note**: Before you can use our application you must open a new tab and log yourself out of Facebook. Facebook stores your personal credentials in your browser, and the application will not work if you are not logged into the test user account.
+**Note**: Before you can use our application you must log yourself out of Facebook. Facebook stores your personal credentials in your browser, and the application will not work if you are not logged into the test user account.
 
 **Test User Credentials**:
 * **email**: jsp506@outlook.com
