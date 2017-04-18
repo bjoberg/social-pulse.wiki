@@ -7,6 +7,13 @@
 
 **Not recommended**: If you would like to test our code locally, please follow the steps below. Again, this is **not recommended** because you will have to download all dependencies and posting to Facebook will not work because the app is in development mode.
 
+# Facebook Testing Account
+Facebook has not approved our application for public use yet so for now you need to sign into our test user Facebook account.
+
+**Credentials**:
+* **email**: jsp506@outlook.com
+* **password**: SocialPulse1234
+
 # Local Setup [not recommended]
 ## Prerequisites
 Please make sure the following items are installed on your local machine.
@@ -15,7 +22,7 @@ Please make sure the following items are installed on your local machine.
 * [NPM](https://nodejs.org/en/download/)
 
 ## Installation
-1. Clone or fork this repository by running the following on the command: `git clone https://github.com/bjoberg/social-pulse`
-2. Within the terminal, navigate to your local repository (/social-pulse) and install all external packages by running the command: `npm install`
+1. Download the [beta testing](#) release to your local computer
+2. Within the terminal, navigate to your downloaded version and install all external packages by running the command: `npm install`
 3. In a new terminal tab start your local mongo daemon by running: `mongod`
 4. Finally, in another new terminal tab, run the following (in /social-pulse directory) to start the local server: `npm start`
