@@ -10,7 +10,9 @@
 # Facebook Testing Account
 Facebook has not approved our application for public use yet so for now you need to sign into our test user Facebook account.
 
-**Credentials**:
+**Note**: Before you can use our application you must open a new tab and log yourself out of Facebook. Facebook stores your personal credentials in your browser, and the application will not work if you are not logged into the test user account.
+
+**Test User Credentials**:
 * **email**: jsp506@outlook.com
 * **password**: SocialPulse1234
 
