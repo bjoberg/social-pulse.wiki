@@ -26,4 +26,4 @@ Please make sure the following items are installed on your local machine.
 2. Within the terminal, navigate to your downloaded version and install all external packages by running the command: `npm install`
 3. In a new terminal tab start your local mongo daemon by running: `mongod`
 4. Finally, in another new terminal tab, run the following (in /social-pulse directory) to start the local server: `npm start`
-5. Once the server starts open your browser and navigate to `http://localhost:8000/`
+5. Once the server starts open your browser and navigate to [http://localhost:8000/](http://localhost:8000/)
